@@ -5,6 +5,7 @@ import { neighborhoods } from "./neighborhoods/data";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://bestaurantsindy.com";
   return [
+    { url: `${base}/say-it-dont-spray-it/sakura-ocean-world-indianapolis-sushi`, lastModified: "2026-11-03", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/`, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/reviews`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/photo-buffet`, lastModified: "2026-09-04", changeFrequency: "monthly", priority: 0.8 },

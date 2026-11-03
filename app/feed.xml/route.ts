@@ -13,6 +13,7 @@ type FeedEntry = {
 };
 
 const sectionEntries: FeedEntry[] = [
+  { title: "Will Indianapolis Sushi Offerings Ever Recover From the Loss of Sakura and Ocean World?", category: "Say It, Don’t Spray It", image: "/og.png", href: "/say-it-dont-spray-it/sakura-ocean-world-indianapolis-sushi", summary: "Sean Matthews on Soji \u201cGeorge\u201d Sato, the dishes that made Ocean World and Sakura matter, and what Indianapolis loses as these longtime restaurants leave their locations.", publishedAt: "2026-11-03T17:00:00-05:00" },
   {
     title: "The Doorbell Dodge: Where to Escape Trick-or-Treaters in Indianapolis",
     category: "Restaurant Guides",

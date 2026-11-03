@@ -7,6 +7,7 @@ const cards = [
   ["Wings","No, You Can Be My Wingman","Korean fried chicken, Buffalo wings, and why soy garlic now holds Sean’s top spot.","NEW #1","wing","/reviews/wingman"],
 ];
 const guides = [
+  ["SAKURA & OCEAN WORLD","George, the dishes we miss, and what Indianapolis is losing.","/say-it-dont-spray-it/sakura-ocean-world-indianapolis-sushi"],
   ["THE DOORBELL DODGE","Dinner, jazz or a movie: put Halloween’s doorbell shift somewhere else.","/guides/escape-trick-or-treaters-indianapolis"],
   ["THANKSGIVING DINNER 2026","Skip the cooking: review-backed picks, published holiday menus and reservation links.","/guides/thanksgiving-dinner-indianapolis-2026"],
   ["TAKE THE VISITORS","Where to take out-of-town guests without embarrassing Indianapolis.","/guides/take-the-visitors"],
