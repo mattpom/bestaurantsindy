@@ -2,7 +2,7 @@ import Link from "next/link";
 import {EmailSignup} from "../components/SiteChrome";
 
 const cards = [
-  ["Blue Sushi Sake Grill","A Great Meal, With One Ghost at the Table","A California roll, a Philly, a Spanish Fly, and edamame charred the way it should be.","GO","sushi","/reviews/blue-sushi-sake-grill"],
+  ["Blue Sushi Sake Grill","A Great Meal, With One Ghost at the Table","A Cali Roll, a Philly, a Spanish Fly, and edamame charred the way it should be.","GO","sushi","/reviews/blue-sushi-sake-grill"],
   ["Mama’s Korean Restaurant","The Best Part Is at the Bottom","Dolsot bibimbap arrives sizzling. Give the rice time against the stone before you mix it.","LET IT SIT","mama","/reviews/mamas-dolsot-bibimbap"],
   ["Broad Ripple","The Day Lox Took a Back Seat","The Tonya Harding stacks turkey, ham, bacon, Colby, and Swiss on a hot steamed bagel.","ORDER THIS","bagel","/reviews/bagel-field-note"],
 ];
