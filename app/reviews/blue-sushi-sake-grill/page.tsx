@@ -3,7 +3,7 @@ import {FieldNote} from "../../../components/FieldNote";
 export const metadata = {
   alternates: { canonical: "/reviews/blue-sushi-sake-grill" },
   title: "A Great Meal, With One Ghost at the Table | BestaurantsIndy",
-  description: "Sean Matthews reviews Blue Sushi Sake Grill at the Ironworks Hotel: a California roll, a Philadelphia roll, a Spanish Fly, and charred edamame — a great meal that still does not fill the Sakura-shaped hole.",
+  description: "Sean Matthews reviews Blue Sushi Sake Grill at the Ironworks Hotel: a Cali Roll, a Philadelphia Roll, a Spanish Fly, and charred edamame — a great meal that still does not fill the Sakura-shaped hole.",
 };
 
 export default function Page() {
@@ -14,10 +14,10 @@ export default function Page() {
       verdict="SEAN'S VERDICT: GO"
       image="/blue-sushi-rolls.jpg"
       noteTitle="Sean’s rule: judge a sushi bar by its standards"
-      note="Any kitchen can chase a signature roll. The tell is whether the basics — the California roll, the Philadelphia roll — get the same care as the showpieces. Here, they do."
+      note="Any kitchen can chase a signature roll. The tell is whether the basics — the Cali Roll, the Philadelphia Roll — get the same care as the showpieces. Here, they do."
     >
       <p className="leadArticle">
-        Four things, no strategy beyond appetite: a California Roll, a Philadelphia Roll, a Spanish Fly, and the charred edamame.
+        Four things, no strategy beyond appetite: a Cali Roll, a Philadelphia Roll, a Spanish Fly, and the charred edamame.
       </p>
 
       <h2>The order</h2>
