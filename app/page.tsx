@@ -33,9 +33,9 @@ export default function Home() {
         <p className="deck">What to order. What it costs. Whether it is worth driving across town. No vague praise. No directory of every place with a fryer.</p>
         <div className="actions"><a className="button red" href="#latest">Find your next meal</a><a className="under" href="#sean">Meet Sean ↘</a></div>
       </div>
-      <a className="heroImg" href="/reviews/sean-likes-wingies" style={{backgroundImage:"url(/fat-dans-wingies.jpeg)",backgroundSize:"cover",backgroundPosition:"center 48%",backgroundColor:"transparent"}} role="img" aria-label="Smoked wings and hand-cut fries at Fat Dan’s Deli">
+      <a className="heroImg" href="/reviews/blue-sushi-sake-grill" style={{backgroundImage:"url(/blue-sushi-rolls.jpg)",backgroundSize:"cover",backgroundPosition:"center",backgroundColor:"transparent"}} role="img" aria-label="Three sushi rolls at Blue Sushi Sake Grill">
         <div className="stamp"><small>SEAN SAYS</small><b>GO.</b></div>
-        <div className="caption"><small>THE CURRENT OBSESSION</small><strong>Fat Dan&apos;s Smoked Wings</strong></div>
+        <div className="caption"><small>THE CURRENT OBSESSION</small><strong>Blue Sushi Sake Grill</strong></div>
       </a>
     </section>
 
