@@ -2,9 +2,9 @@ import Link from "next/link";
 import {EmailSignup} from "../components/SiteChrome";
 
 const cards = [
+  ["Blue Sushi Sake Grill","A Great Meal, With One Ghost at the Table","A California roll, a Philly, a Spanish Fly, and edamame charred the way it should be.","GO","sushi","/reviews/blue-sushi-sake-grill"],
   ["Mama’s Korean Restaurant","The Best Part Is at the Bottom","Dolsot bibimbap arrives sizzling. Give the rice time against the stone before you mix it.","LET IT SIT","mama","/reviews/mamas-dolsot-bibimbap"],
   ["Broad Ripple","The Day Lox Took a Back Seat","The Tonya Harding stacks turkey, ham, bacon, Colby, and Swiss on a hot steamed bagel.","ORDER THIS","bagel","/reviews/bagel-field-note"],
-  ["Wings","No, You Can Be My Wingman","Korean fried chicken, Buffalo wings, and why soy garlic now holds Sean’s top spot.","NEW #1","wing","/reviews/wingman"],
 ];
 const guides = [
   ["SAKURA & OCEAN WORLD","George, the dishes we miss, and what Indianapolis is losing.","/say-it-dont-spray-it/sakura-ocean-world-indianapolis-sushi"],
@@ -49,7 +49,7 @@ export default function Home() {
       <div className="heading"><div><p className="eyebrow">LATEST INTELLIGENCE</p><h2>Eat better this week.</h2></div><p>Three opinions. Zero committee meetings.</p></div>
       <div className="cards">
         {cards.map(([kicker,title,copy,verdict,img,href])=><article key={title}>
-          <div className={`cardImg ${img}`} style={img==="fatdans"?{backgroundImage:"url(/fat-dans-wingies.jpeg)",backgroundSize:"cover",backgroundPosition:"center 47%",backgroundColor:"transparent"}:img==="wing"?{backgroundImage:"url(/colonel-crying.webp)"}:img==="mama"?{backgroundImage:"url(/mamas-dolsot-bibimbap.jpg)",backgroundSize:"cover",backgroundPosition:"center 58%",backgroundColor:"transparent"}:undefined} role="img" aria-label={title}><span>{verdict}</span></div>
+          <div className={`cardImg ${img}`} style={img==="sushi"?{backgroundImage:"url(/blue-sushi-rolls.jpg)",backgroundSize:"cover",backgroundPosition:"center",backgroundColor:"transparent"}:img==="fatdans"?{backgroundImage:"url(/fat-dans-wingies.jpeg)",backgroundSize:"cover",backgroundPosition:"center 47%",backgroundColor:"transparent"}:img==="wing"?{backgroundImage:"url(/colonel-crying.webp)"}:img==="mama"?{backgroundImage:"url(/mamas-dolsot-bibimbap.jpg)",backgroundSize:"cover",backgroundPosition:"center 58%",backgroundColor:"transparent"}:undefined} role="img" aria-label={title}><span>{verdict}</span></div>
           <div className="cardCopy"><p className="kicker">{kicker}</p><h3>{title}</h3><p>{copy}</p><a href={href}>Read Sean&apos;s take →</a></div>
         </article>)}
       </div>
@@ -68,7 +68,7 @@ export default function Home() {
 
     <section className="sayHome section" id="say-it-dont-spray-it">
       <div className="sayIntro"><p className="eyebrow">SAY IT, DON&apos;T SPRAY IT</p><h2>Strong opinions. Minimal table cleanup.</h2><p>Sean on Indianapolis food culture, restaurant trends, pricing, service, and the dining ideas this city is still missing.</p><a className="button red" href="/say-it-dont-spray-it">Read the Opinions</a></div>
-      <a className="sayFeature" href="/say-it-dont-spray-it/portillos-follow-your-heart"><div><span>THE LATEST OPINION · CHAIN RESTAURANTS</span><h3>I Don’t Care That It’s a Chain</h3><p>Good food does not deserve automatic dismissal just because another location exists. Sometimes you have to follow your heart.</p><b>Read Sean&apos;s take →</b></div></a>
+      <a className="sayFeature" href="/say-it-dont-spray-it/the-server-who-doesnt-eat-sushi"><div><span>THE LATEST OPINION · SERVICE</span><h3>The Server Who Doesn’t Eat Sushi</h3><p>At Blue Sushi Sake Grill, my server told me she doesn’t eat sushi. If you don’t eat the food, you shouldn’t serve the food.</p><b>Read Sean&apos;s take →</b></div></a>
     </section>
 
     <section className="guides section" id="guides">
