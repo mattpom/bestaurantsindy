@@ -10,6 +10,15 @@ export type ReviewEntry = {
 
 export const reviewEntries: ReviewEntry[] = [
   {
+    title: "A Great Meal, With One Ghost at the Table",
+    category: "Blue Sushi Sake Grill",
+    verdict: "Go",
+    image: "/blue-sushi-rolls.jpg",
+    href: "/reviews/blue-sushi-sake-grill",
+    summary: "A California roll, a Philly, a Spanish Fly, and properly charred edamame at the Ironworks Hotel sushi bar — a great meal that still does not fill the Sakura-shaped hole.",
+    publishedAt: "2026-12-11T16:00:00-05:00",
+  },
+  {
     title: "Half and Half Is the Whole Point",
     category: "Yats",
     verdict: "Order Half and Half",
