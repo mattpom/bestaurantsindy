@@ -15,7 +15,7 @@ export const reviewEntries: ReviewEntry[] = [
     verdict: "Go",
     image: "/blue-sushi-rolls.jpg",
     href: "/reviews/blue-sushi-sake-grill",
-    summary: "A California roll, a Philly, a Spanish Fly, and properly charred edamame at the Ironworks Hotel sushi bar — a great meal that still does not fill the Sakura-shaped hole.",
+    summary: "A Cali Roll, a Philly, a Spanish Fly, and properly charred edamame at the Ironworks Hotel sushi bar — a great meal that still does not fill the Sakura-shaped hole.",
     publishedAt: "2026-12-11T16:00:00-05:00",
   },
   {
