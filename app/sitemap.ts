@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { diningGuides } from "./guides/data";
 import { neighborhoods } from "./neighborhoods/data";
+import { reviewEntries } from "./reviews/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://bestaurantsindy.com";
@@ -31,18 +32,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/terms`, changeFrequency: "yearly", priority: 0.3 },
     { url: `${base}/affiliate-disclosure`, changeFrequency: "yearly", priority: 0.3 },
     { url: `${base}/cookie-policy`, changeFrequency: "yearly", priority: 0.3 },
-    { url: `${base}/reviews/mamas-dolsot-bibimbap`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/reviews/yats-half-and-half`, lastModified: "2026-09-04", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/reviews/sean-likes-wingies`, changeFrequency: "monthly", priority: 0.8 },
+    ...reviewEntries.map(({ href, publishedAt }) => ({
+      url: `${base}${href}`,
+      lastModified: publishedAt.slice(0, 10),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     { url: `${base}/reviews/i-got-goosed-and-liked-it`, lastModified: "2026-09-01", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/reviews/pork-chop-field-note`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/reviews/ramen-field-note`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/reviews/bagel-field-note`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/reviews/wingman`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/field-notes/crunch-coat-cone`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/out-of-sight-not-out-of-mind`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/out-of-sight-not-out-of-mind/princes-hot-chicken`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/say-it-dont-spray-it`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/say-it-dont-spray-it/the-server-who-doesnt-eat-sushi`, lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/say-it-dont-spray-it/indianapolis-seafood-problem`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/say-it-dont-spray-it/portillos-follow-your-heart`, lastModified: "2026-09-04", changeFrequency: "monthly", priority: 0.8 },
   ];
