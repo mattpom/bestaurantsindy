@@ -2,8 +2,8 @@ import Link from "next/link";
 import {EmailSignup} from "../components/SiteChrome";
 
 const cards = [
-  ["Blue Sushi Sake Grill","A Great Meal, With One Ghost at the Table","A Cali Roll, a Philly, a Spanish Fly, and edamame charred the way it should be.","GO","sushi","/reviews/blue-sushi-sake-grill"],
-  ["Mama’s Korean Restaurant","The Best Part Is at the Bottom","Dolsot bibimbap arrives sizzling. Give the rice time against the stone before you mix it.","LET IT SIT","mama","/reviews/mamas-dolsot-bibimbap"],
+  ["One World Market","My Number Three, Until There Was Only One Left","A Japanese grocery store with a food court — curry to ramen — and sushi that outlasted the two places ranked above it.","GO","oneworld","/reviews/one-world-market"],
+["Mama’s Korean Restaurant","The Best Part Is at the Bottom","Dolsot bibimbap arrives sizzling. Give the rice time against the stone before you mix it.","LET IT SIT","mama","/reviews/mamas-dolsot-bibimbap"],
   ["Broad Ripple","The Day Lox Took a Back Seat","The Tonya Harding stacks turkey, ham, bacon, Colby, and Swiss on a hot steamed bagel.","ORDER THIS","bagel","/reviews/bagel-field-note"],
 ];
 const guides = [
@@ -33,10 +33,10 @@ export default function Home() {
         <p className="deck">What to order. What it costs. Whether it is worth driving across town. No vague praise. No directory of every place with a fryer.</p>
         <div className="actions"><a className="button red" href="#latest">Find your next meal</a><a className="under" href="#sean">Meet Sean ↘</a></div>
       </div>
-      <a className="heroImg" href="/reviews/blue-sushi-sake-grill" style={{backgroundImage:"url(/blue-sushi-rolls.jpg)",backgroundSize:"cover",backgroundPosition:"center",backgroundColor:"transparent"}} role="img" aria-label="Three sushi rolls at Blue Sushi Sake Grill">
-        <div className="stamp"><small>SEAN SAYS</small><b>GO.</b></div>
-        <div className="caption"><small>THE CURRENT OBSESSION</small><strong>Blue Sushi Sake Grill</strong></div>
-      </a>
+       <a className="heroImg" href="/reviews/one-world-market" style={{backgroundImage:"url(/one-world-market-tempura-shrimp-roll.jpg)",backgroundSize:"cover",backgroundPosition:"center",backgroundColor:"transparent"}} role="img" aria-label="Tempura shrimp roll at One World Market">
+  <div className="stamp"><small>SEAN SAYS</small><b>GO.</b></div>
+            <div className="caption"><small>THE CURRENT OBSESSION</small><strong>One World Market</strong></div>
+       </a> 
     </section>
 
     <div className="ticker"><span>WHAT TO ORDER</span><b>•</b><span>WHAT TO SKIP</span><b>•</b><span>WHAT IT COSTS</span><b>•</b><span>WORTH THE DRIVE?</span></div>
@@ -49,7 +49,7 @@ export default function Home() {
       <div className="heading"><div><p className="eyebrow">LATEST INTELLIGENCE</p><h2>Eat better this week.</h2></div><p>Three opinions. Zero committee meetings.</p></div>
       <div className="cards">
         {cards.map(([kicker,title,copy,verdict,img,href])=><article key={title}>
-          <div className={`cardImg ${img}`} style={img==="sushi"?{backgroundImage:"url(/blue-sushi-rolls.jpg)",backgroundSize:"cover",backgroundPosition:"center",backgroundColor:"transparent"}:img==="fatdans"?{backgroundImage:"url(/fat-dans-wingies.jpeg)",backgroundSize:"cover",backgroundPosition:"center 47%",backgroundColor:"transparent"}:img==="wing"?{backgroundImage:"url(/colonel-crying.webp)"}:img==="mama"?{backgroundImage:"url(/mamas-dolsot-bibimbap.jpg)",backgroundSize:"cover",backgroundPosition:"center 58%",backgroundColor:"transparent"}:undefined} role="img" aria-label={title}><span>{verdict}</span></div>
+          <div className={`cardImg ${img}`} style={img==="sushi"?{backgroundImage:"url(/blue-sushi-rolls.jpg)",backgroundSize:"cover",backgroundPosition:"center",backgroundColor:"transparent"}:img==="oneworld"?{backgroundImage:"url(/one-world-market-tempura-shrimp-roll.jpg)",backgroundSize:"cover",backgroundPosition:"center",backgroundColor:"transparent"}:img==="fatdans"?{backgroundImage:"url(/fat-dans-wingies.jpeg)",backgroundSize:"cover",backgroundPosition:"center 47%",backgroundColor:"transparent"}:img==="wing"?{backgroundImage:"url(/colonel-crying.webp)"}:img==="mama"?{backgroundImage:"url(/mamas-dolsot-bibimbap.jpg)",backgroundSize:"cover",backgroundPosition:"center 58%",backgroundColor:"transparent"}:undefined} role="img" aria-label={title}><span>{verdict}</span></div>
           <div className="cardCopy"><p className="kicker">{kicker}</p><h3>{title}</h3><p>{copy}</p><a href={href}>Read Sean&apos;s take →</a></div>
         </article>)}
       </div>
