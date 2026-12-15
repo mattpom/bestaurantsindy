@@ -10,6 +10,15 @@ export type ReviewEntry = {
 
 export const reviewEntries: ReviewEntry[] = [
   {
+    title: "My Number Three, Until There Was Only One Left",
+    category: "One World Market",
+    verdict: "Go",
+    image: "/one-world-market-tempura-shrimp-roll.jpg",
+    href: "/reviews/one-world-market",
+    summary: "A Japanese grocery store in Castleton with a food court running from curry to ramen — and sushi that was Sean's third favorite in Indianapolis until Ocean World and Sakura closed. Now it is number one.",
+    publishedAt: "2026-12-15T17:52:00-05:00",
+  },
+  {
     title: "A Great Meal, With One Ghost at the Table",
     category: "Blue Sushi Sake Grill",
     verdict: "Go",
