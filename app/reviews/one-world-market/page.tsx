@@ -4,6 +4,19 @@ export const metadata = {
   alternates: { canonical: "/reviews/one-world-market" },
   title: "My Number Three, Until There Was Only One Left | BestaurantsIndy",
   description: "Sean Matthews reviews One World Market in Castleton: a Japanese grocery store with a food court running from curry to ramen — and sushi that was his third favorite in Indianapolis until Ocean World and Sakura closed. Now it is number one.",
+  openGraph: {
+    title: "My Number Three, Until There Was Only One Left | BestaurantsIndy",
+    description: "Sean Matthews reviews One World Market in Castleton: a Japanese grocery store with a food court running from curry to ramen — and sushi that was his third favorite in Indianapolis until Ocean World and Sakura closed. Now it is number one.",
+    type: "article",
+    url: "/reviews/one-world-market",
+    images: ["/one-world-market-tempura-shrimp-roll.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "My Number Three, Until There Was Only One Left | BestaurantsIndy",
+    description: "Sean Matthews reviews One World Market in Castleton: a Japanese grocery store with a food court running from curry to ramen — and sushi that was his third favorite in Indianapolis until Ocean World and Sakura closed. Now it is number one.",
+    images: ["/one-world-market-tempura-shrimp-roll.jpg"],
+  },
 };
 
 export default function Page() {
