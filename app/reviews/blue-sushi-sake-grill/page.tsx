@@ -22,6 +22,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="A Great Meal, With One Ghost at the Table"
       category="BLUE SUSHI SAKE GRILL · REVIEW"
       verdict="SEAN'S VERDICT: GO"
