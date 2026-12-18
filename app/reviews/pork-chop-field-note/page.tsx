@@ -8,6 +8,8 @@ export const metadata={
 
 export default function Page(){
   return <FieldNote
+    description={metadata.description}
+    path={metadata.alternates.canonical}
     title="Hall of Sean: Spoke & Steele’s Pork Chop"
     category="SPOKE & STEELE · HALL OF SEAN"
     verdict="STATUS: THIS EXACT DISH IS NO LONGER ON THE MENU"
