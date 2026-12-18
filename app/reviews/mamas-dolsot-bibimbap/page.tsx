@@ -4,6 +4,19 @@ export const metadata = {
   alternates: { canonical: "/reviews/mamas-dolsot-bibimbap" },
   title: "The Best Part Is at the Bottom | BestaurantsIndy",
   description: "Mama’s Korean Restaurant serves dolsot bibimbap in a sizzling stone pot. Sean’s advice: let it sit before mixing so the rice at the bottom becomes deeply crisp.",
+  openGraph: {
+    title: "The Best Part Is at the Bottom | BestaurantsIndy",
+    description: "Mama’s Korean Restaurant serves dolsot bibimbap in a sizzling stone pot. Sean’s advice: let it sit before mixing so the rice at the bottom becomes deeply crisp.",
+    type: "article",
+    url: "/reviews/mamas-dolsot-bibimbap",
+    images: ["/mamas-dolsot-bibimbap.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The Best Part Is at the Bottom | BestaurantsIndy",
+    description: "Mama’s Korean Restaurant serves dolsot bibimbap in a sizzling stone pot. Sean’s advice: let it sit before mixing so the rice at the bottom becomes deeply crisp.",
+    images: ["/mamas-dolsot-bibimbap.jpg"],
+  },
 };
 
 export default function Page() {
