@@ -1,4 +1,5 @@
 import {SiteFooter,SiteHeader} from "../../../components/SiteChrome";
+import {ArticleJsonLd} from "../../../components/JsonLd";
 
 export const metadata = {
   alternates: { canonical: "/say-it-dont-spray-it/portillos-follow-your-heart" },
@@ -23,6 +24,7 @@ export default function Page() {
   return (
     <main>
       <SiteHeader/>
+      <ArticleJsonLd headline="I Don’t Care That It’s a Chain. Sometimes You Have to Follow Your Heart" description={metadata.description} path={metadata.alternates.canonical} image="/portillos-italian-beef.jpg"/>
       <article className="articlePage opinionArticle">
         <div className="articleHead">
           <p className="eyebrow">SAY IT, DON’T SPRAY IT · ONE MAN’S OPINION</p>
