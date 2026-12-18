@@ -9,6 +9,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="Hooray for Ray"
       category="RAMEN RAY · FIELD NOTE"
       verdict="SEAN'S VERDICT: ORDER THE SPICY MISO"
