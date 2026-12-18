@@ -1,4 +1,5 @@
 import { SiteHeader, SiteFooter } from "../../../components/SiteChrome";
+import { ArticleJsonLd } from "../../../components/JsonLd";
 export const metadata = {
  title: "Will Indianapolis Sushi Offerings Ever Recover From the Loss of Sakura and Ocean World?" + " | BestaurantsIndy",
  description: "Sean Matthews on Soji “George” Sato, the dishes that made Ocean World and Sakura matter, and what Indianapolis loses as these longtime restaurants leave their locations.",
@@ -6,7 +7,7 @@ export const metadata = {
  openGraph: { title: "Will Indianapolis Sushi Offerings Ever Recover From the Loss of Sakura and Ocean World?", description: "Sean Matthews on Soji “George” Sato, the dishes that made Ocean World and Sakura matter, and what Indianapolis loses as these longtime restaurants leave their locations.", type: "article", publishedTime: "2026-11-03T17:00:00-05:00", authors: ["Sean Matthews"], images: ["/og.png"] },
  twitter: { card: "summary_large_image", title: "Will Indianapolis Sushi Offerings Ever Recover From the Loss of Sakura and Ocean World?", description: "Sean Matthews on Soji “George” Sato, the dishes that made Ocean World and Sakura matter, and what Indianapolis loses as these longtime restaurants leave their locations.", images: ["/og.png"] }
 };
-export default function Page() { return <main><SiteHeader/><article className="articlePage opinionArticle"><div className="articleHead">
+export default function Page() { return <main><SiteHeader/><ArticleJsonLd headline="Will Indianapolis Sushi Offerings Ever Recover From the Loss of Sakura and Ocean World?" description={metadata.description} path={metadata.alternates.canonical}/><article className="articlePage opinionArticle"><div className="articleHead">
 <p className="eyebrow">SAY IT, DON&apos;T SPRAY IT · ONE MAN&apos;S OPINION</p>
 <h1>Will Indianapolis Sushi Offerings Ever Recover From the Loss of Sakura and Ocean World?</h1><p className="opinionDeck">The soft-shell crab. The tuna tartare. The rolls. And the chef who made them worth coming back for.</p>
 <div className="opinionByline"><img src="/sean-profile-blue.png" alt="Sean Matthews"/><div><span>OPINION BY</span><strong>Sean Matthews</strong></div></div>
