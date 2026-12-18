@@ -22,6 +22,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="My Number Three, Until There Was Only One Left"
       category="ONE WORLD MARKET · REVIEW"
       verdict="SEAN'S VERDICT: GO"
