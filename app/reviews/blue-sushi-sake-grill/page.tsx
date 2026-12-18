@@ -4,6 +4,19 @@ export const metadata = {
   alternates: { canonical: "/reviews/blue-sushi-sake-grill" },
   title: "A Great Meal, With One Ghost at the Table | BestaurantsIndy",
   description: "Sean Matthews reviews Blue Sushi Sake Grill at the Ironworks Hotel: a Cali Roll, a Philadelphia Roll, a Spanish Fly, and charred edamame — a great meal that still does not fill the Sakura-shaped hole.",
+  openGraph: {
+    title: "A Great Meal, With One Ghost at the Table | BestaurantsIndy",
+    description: "Sean Matthews reviews Blue Sushi Sake Grill at the Ironworks Hotel: a Cali Roll, a Philadelphia Roll, a Spanish Fly, and charred edamame — a great meal that still does not fill the Sakura-shaped hole.",
+    type: "article",
+    url: "/reviews/blue-sushi-sake-grill",
+    images: ["/blue-sushi-rolls.jpg"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "A Great Meal, With One Ghost at the Table | BestaurantsIndy",
+    description: "Sean Matthews reviews Blue Sushi Sake Grill at the Ironworks Hotel: a Cali Roll, a Philadelphia Roll, a Spanish Fly, and charred edamame — a great meal that still does not fill the Sakura-shaped hole.",
+    images: ["/blue-sushi-rolls.jpg"],
+  },
 };
 
 export default function Page() {
