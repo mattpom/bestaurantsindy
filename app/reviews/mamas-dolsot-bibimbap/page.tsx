@@ -22,6 +22,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="The Best Part Is at the Bottom"
       category="MAMA’S KOREAN RESTAURANT · REVIEW"
       verdict="SEAN'S VERDICT: LET IT SIT"
