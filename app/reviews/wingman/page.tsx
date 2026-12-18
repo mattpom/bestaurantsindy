@@ -1,4 +1,5 @@
 import {SiteFooter,SiteHeader} from "../../../components/SiteChrome";
+import {ArticleJsonLd} from "../../../components/JsonLd";
 
 export const metadata={
   alternates: { canonical: "/reviews/wingman" },
@@ -22,6 +23,7 @@ export const metadata={
 export default function Wingman(){
   return <main>
     <SiteHeader/>
+    <ArticleJsonLd headline="No, You Can Be My Wingman" description={metadata.description} path={metadata.alternates.canonical} image="/colonel-crying.webp"/>
     <article className="articlePage">
       <div className="articleHead">
         <p className="eyebrow">WINGS · INDIANAPOLIS</p>
