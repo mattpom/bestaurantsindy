@@ -22,6 +22,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="I Got Goosed and Liked It"
       category="GOOSE THE MARKET · REVIEW"
       verdict="SEAN'S VERDICT: ORDER THE GOOSE"
