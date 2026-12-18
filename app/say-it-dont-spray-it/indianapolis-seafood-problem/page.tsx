@@ -1,4 +1,5 @@
 import { SiteHeader, SiteFooter } from "../../../components/SiteChrome";
+import { ArticleJsonLd } from "../../../components/JsonLd";
 
 export const metadata = {
   alternates: { canonical: "/say-it-dont-spray-it/indianapolis-seafood-problem" },
@@ -11,6 +12,7 @@ export default function Page() {
   return (
     <main>
       <SiteHeader />
+      <ArticleJsonLd headline="Indianapolis Has a Seafood Problem" description={metadata.description} path={metadata.alternates.canonical} />
       <article className="articlePage opinionArticle">
         <div className="articleHead">
           <p className="eyebrow">
