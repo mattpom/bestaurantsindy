@@ -22,6 +22,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="Half and Half Is the Whole Point"
       category="YATS · REVIEW"
       verdict="SEAN’S VERDICT: ORDER HALF AND HALF"
