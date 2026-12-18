@@ -10,6 +10,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="Sean Likes Wingies"
       category="FAT DAN’S DELI · SOBRO REVIEW"
       verdict="SEAN’S VERDICT: SMOKE FIRST. FRY SECOND. GO CUBS."
