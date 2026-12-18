@@ -9,6 +9,8 @@ export const metadata = {
 export default function Page() {
   return (
     <FieldNote
+      description={metadata.description}
+      path={metadata.alternates.canonical}
       title="The Day Lox Took a Back Seat"
       category="BROAD RIPPLE · FIELD NOTE"
       verdict="SEAN'S VERDICT: ORDER THE TONYA HARDING"
