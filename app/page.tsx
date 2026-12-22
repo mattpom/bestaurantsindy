@@ -30,8 +30,6 @@ const cards = [
 
 const guides = [
   ["SAKURA & OCEAN WORLD", "George, the dishes we miss, and what Indianapolis is losing.", "/say-it-dont-spray-it/sakura-ocean-world-indianapolis-sushi"],
-  ["THE DOORBELL DODGE", "Dinner, jazz or a movie: put Halloween's doorbell shift somewhere else.", "/guides/escape-trick-or-treaters-indianapolis"],
-  ["THANKSGIVING DINNER 2026", "Skip the cooking: review-backed picks, published holiday menus and reservation links.", "/guides/thanksgiving-dinner-indianapolis-2026"],
   ["TAKE THE VISITORS", "Where to take out-of-town guests without embarrassing Indianapolis.", "/guides/take-the-visitors"],
   ["DATE NIGHT", "Enough atmosphere—and food good enough to justify it.", "/guides/date-night"],
   ["LUNCH UNDER $20", "A proper meal without a financial planning session.", "/guides/lunch-under-20"],
@@ -132,40 +130,6 @@ export default function Home() {
         <b>•</b>
         <span>WORTH THE DRIVE?</span>
       </div>
-
-      <section className="doorbellHome" aria-labelledby="doorbell-home-title">
-        <div>
-          <span>HALLOWEEN · OCTOBER 31</span>
-          <h2 id="doorbell-home-title">The Doorbell Dodge.</h2>
-          <p>
-            Five places to trade candy duty for dinner, jazz or a movie. Pick
-            your escape.
-          </p>
-        </div>
-        <Link href="/guides/escape-trick-or-treaters-indianapolis">
-          Make an evening of it →
-        </Link>
-      </section>
-
-      <section className="thanksgivingHome" aria-labelledby="thanksgiving-home-title">
-        <div>
-          <p className="eyebrow">NOVEMBER 26 · THE HOLIDAY TABLE</p>
-          <h2 id="thanksgiving-home-title">
-            Thanksgiving dinner. Somebody else’s kitchen.
-          </h2>
-          <p>
-            Compare Indianapolis restaurants using Yelp, diner reviews and
-            published 2026 menus. Know the price—and what still needs
-            checking—before you reserve.
-          </p>
-        </div>
-        <Link
-          className="button red"
-          href="/guides/thanksgiving-dinner-indianapolis-2026"
-        >
-          Read the guide →
-        </Link>
-      </section>
 
       <section className="section" id="latest">
         <div className="heading">
