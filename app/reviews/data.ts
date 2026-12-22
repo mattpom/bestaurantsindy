@@ -83,7 +83,7 @@ export const reviewEntries: ReviewEntry[] = [
     category: "Yats",
     verdict: "Go",
     image: "/yats-clean.jpg",
-    href: "/reviews/yats-field-note",
+    href: "/reviews/yats-half-and-half",
     summary:
       "A half order of the Drunken Chicken at the bar, with a spoon, where the best seats in the house cost nothing extra. The dish arrived as described, and then better.",
     publishedAt: "2026-11-17T12:00:00-05:00",
@@ -110,7 +110,7 @@ export const reviewEntries: ReviewEntry[] = [
     category: "Mama's Korean Restaurant",
     verdict: "Go",
     image: "/mamas-dolsot-bibimbap.jpg",
-    href: "/reviews/mamas-korean",
+    href: "/reviews/mamas-dolsot-bibimbap",
     summary:
       "A dolsot bibimbap that keeps sizzling long after it leaves the kitchen. The egg, the vegetables, and the gochujang come together in a bowl that is worth the noise.",
     publishedAt: "2026-10-27T12:00:00-04:00",
