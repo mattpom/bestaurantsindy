@@ -49,7 +49,8 @@ export default function Home() {
           <a href="/photo-buffet">Photo Buffet</a>
           <a href="/field-notes">Field Notes</a>
           <a href="/guides">Guides</a>
-          <a href="/neighborhoods">Neighborhoods</a>
+          <a href="/walk-in-cooler">Walk-In Cooler</a>
+          <a href="/neighborhoods">Neighbo rhoods</a>
           <a href="/out-of-sight-not-out-of-mind">Out of Sight, Not Out of Mind</a>
           <a href="/say-it-dont-spray-it">Say It, Don&apos;t Spray It</a>
           <a href="/about">About Sean</a>
@@ -63,6 +64,7 @@ export default function Home() {
             <a href="/photo-buffet">Photo Buffet</a>
             <a href="/field-notes">Field Notes</a>
             <a href="/guides">Guides</a>
+            <a href="/walk-in-cooler">Walk-In Cooler</a>
             <a href="/neighborhoods">Neighborhoods</a>
             <a href="/out-of-sight-not-out-of-mind">Out of Sight, Not Out of Mind</a>
             <a href="/say-it-dont-spray-it">Say It, Don&apos;t Spray It</a>
@@ -464,18 +466,24 @@ export default function Home() {
 
       <EmailSignup />
 
+            <section className="cooler">
+                    <h2>The Walk-In Cooler.</h2>        
+        <p>Our archive. When a guide’s season ends — Halloween, Thanksgiving, and whatever comes next — it doesn’t disappear. It goes in the cooler: kept cold, still good, and back out when its season comes around again.</p>
+                      <a href="/walk-in-cooler">Step into the cooler →</a>
+            </section>
       <footer>
         <Link className="logo" href="/">
           Restaurants<span>Indy</span>
         </Link>
-        <p>Indianapolis restaurants worth leaving the house for.</p>
+                        <p>Indianapolis restaurants worth leaving the house for.</p>
         <div>
           <a href="/reviews">Reviews</a>
           <a href="/photo-buffet">Photo Buffet</a>
           <a href="/field-notes">Field Notes</a>
           <a href="/say-it-dont-spray-it">Say It, Don&apos;t Spray It</a>
           <a href="/guides">Guides</a>
-          <a href="/about">About</a>
+          <a href="/walk-in-cooler">Walk-In Cooler</a>
+           <a href="/about">About</a>
           <a href="/editorial-policy">Editorial policy</a>
           <a href="/privacy">Privacy</a>
           <a href="/terms">Terms</a>
