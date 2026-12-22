@@ -50,7 +50,7 @@ export default function Home() {
           <a href="/field-notes">Field Notes</a>
           <a href="/guides">Guides</a>
           <a href="/walk-in-cooler">Walk-In Cooler</a>
-          <a href="/neighborhoods">Neighbo rhoods</a>
+          <a href="/neighborhoods">Neighborhoods</a>
           <a href="/out-of-sight-not-out-of-mind">Out of Sight, Not Out of Mind</a>
           <a href="/say-it-dont-spray-it">Say It, Don&apos;t Spray It</a>
           <a href="/about">About Sean</a>
