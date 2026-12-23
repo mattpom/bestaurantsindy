@@ -6,8 +6,9 @@ import { reviewEntries } from "./reviews/data";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://bestaurantsindy.com";
   return [
+    { url: `${base}/say-it-dont-spray-it/st-elmo-cocktail-sauce-too-hot`, lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/say-it-dont-spray-it/sakura-ocean-world-indianapolis-sushi`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 1 },
+    { url: `${base}/`, lastModified: "2026-12-23", changeFrequency: "weekly", priority: 1 },
     { url: `${base}/reviews`, lastModified: "2026-12-21", changeFrequency: "daily", priority: 0.9 },
     { url: `${base}/photo-buffet`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/field-notes`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.8 },
@@ -43,6 +44,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/field-notes/crunch-coat-cone`, lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/out-of-sight-not-out-of-mind`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/out-of-sight-not-out-of-mind/the-dirty-bird-and-other-tales`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/say-it-dont-spray-it`, lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/say-it-dont-spray-it`, lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.8 },
   ];
 }
