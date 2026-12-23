@@ -24,7 +24,7 @@ export default function Page() { return <main><SiteHeader/><ArticleJsonLd headli
 <p>That means this cocktail sauce should make the shrimp taste better. Instead, it makes the shrimp taste like the sauce.</p>
 <h2>Where did the shrimp go?</h2>
 <p>Think of <a href="/guides/best-shrimp-cocktail-indianapolis">the best shrimp cocktail in Indianapolis</a> as a test. Dip a shrimp in this and all you taste is cocktail sauce. No shrimp, no sweetness, no ocean — just fire.</p>
-<p>So why bother with the shrimp? Or the crab meat? Or the fish. You notice them, and you still know what you ordered.</p>
+<p>So why bother with the shrimp? Put this sauce on a saltine and you'd have the same experience for a lot less money. At that point, the shrimp is just a spoon.</p>
 <h2>But the heat is the point</h2>
 <p>For plenty of people, it is. If you’re chasing that horseradish hit, this sauce delivers, and I won’t talk you out of it.</p>
 <h2>The verdict</h2>
