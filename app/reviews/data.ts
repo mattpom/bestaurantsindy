@@ -82,7 +82,7 @@ export const reviewEntries: ReviewEntry[] = [
     title: "Yats, From My Seat at the Bar",
     category: "Yats",
     verdict: "Go",
-    image: "/yats-clean.jpg",
+    image:"/yats-red-beans-crawfish-etouffee.jpg",
     href: "/reviews/yats-half-and-half",
     summary:
       "A half order of the Drunken Chicken at the bar, with a spoon, where the best seats in the house cost nothing extra. The dish arrived as described, and then better.",
@@ -90,7 +90,7 @@ export const reviewEntries: ReviewEntry[] = [
     buffet: [
       {
         dish: "Drunken Chicken",
-        image: "/yats-clean.jpg",
+        image:"/yats-red-beans-crawfish-etouffee.jpg", 
         location: "MASS AVE · CAJUN",
       },
     ],
