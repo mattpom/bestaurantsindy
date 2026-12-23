@@ -291,7 +291,7 @@ export default function Home() {
         >
           <div>
             <span>THE LATEST OPINION · SAUCES</span>
-            <h3>Unpopular Opinion: St.&nbsp;Elmo’s Cocktail Sauce Is Too Hot</h3>
+                      <h3>I’m Saying It Out Loud: St.&nbsp;Elmo’s Cocktail Sauce Is Too Hot</h3>
             <p>
               A sauce is supposed to accompany the shrimp. This one replaces
               it.
