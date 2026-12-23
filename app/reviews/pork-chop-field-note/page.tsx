@@ -4,6 +4,8 @@ export const metadata={
   alternates: { canonical: "/reviews/pork-chop-field-note" },
   title:"Hall of Sean: Spoke & Steele’s Pork Chop | BestaurantsIndy",
   description:"A retired Spoke & Steele pork chop earns a place in Sean’s personal hall of fame—and represents the quality still worth visiting for.",
+  openGraph: { title: "Hall of Sean: Spoke & Steele’s Pork Chop | BestaurantsIndy", description: "A retired Spoke & Steele pork chop earns a place in Sean’s personal hall of fame—and represents the quality still worth visiting for.", type: "article", images: ["/chop-clean.png"] },
+  twitter: { card: "summary_large_image", title: "Hall of Sean: Spoke & Steele’s Pork Chop | BestaurantsIndy", description: "A retired Spoke & Steele pork chop earns a place in Sean’s personal hall of fame—and represents the quality still worth visiting for.", images: ["/chop-clean.png"] },
 };
 
 export default function Page(){
@@ -31,5 +33,5 @@ export default function Page(){
     <p>The exact pork chop pictured is history, but it remains representative of the polished, ambitious food Spoke & Steele is capable of serving. Go for what the kitchen is cooking now—not expecting this plate, but knowing the restaurant has produced food worthy of remembering.</p>
 
     <p><strong>Spoke & Steele</strong><br/>Indianapolis</p>
-  </FieldNote>;
-}
+    </FieldNote>;
+  }
