@@ -4,6 +4,8 @@ export const metadata = {
   alternates: { canonical: "/reviews/ramen-field-note" },
   title: "Hooray for Ray | BestaurantsIndy",
   description: "Ramen Ray's Spicy Miso brings pork broth, miso, chili heat, chashu, egg, noodles, and vegetables together in one substantial bowl.",
+  openGraph: { title: "Hooray for Ray | BestaurantsIndy", description: "Ramen Ray's Spicy Miso brings pork broth, miso, chili heat, chashu, egg, noodles, and vegetables together in one substantial bowl.", type: "article", images: ["/ramen-clean.png"] },
+  twitter: { card: "summary_large_image", title: "Hooray for Ray | BestaurantsIndy", description: "Ramen Ray's Spicy Miso brings pork broth, miso, chili heat, chashu, egg, noodles, and vegetables together in one substantial bowl.", images: ["/ramen-clean.png"] },
 };
 
 export default function Page() {
