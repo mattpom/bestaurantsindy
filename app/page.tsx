@@ -287,14 +287,14 @@ export default function Home() {
         </div>
         <a
           className="sayFeature"
-          href="/say-it-dont-spray-it/the-server-who-doesnt-eat-sushi"
+          href="/say-it-dont-spray-it/st-elmo-cocktail-sauce-too-hot"
         >
           <div>
-            <span>THE LATEST OPINION · SERVICE</span>
-            <h3>The Server Who Doesn’t Eat Sushi</h3>
+            <span>THE LATEST OPINION · SAUCES</span>
+            <h3>Unpopular Opinion: St.&nbsp;Elmo’s Cocktail Sauce Is Too Hot</h3>
             <p>
-              At Blue Sushi Sake Grill, my server told me she doesn’t eat
-              sushi. If you don’t eat the food, you shouldn’t serve the food.
+              A sauce is supposed to accompany the shrimp. This one replaces
+              it.
             </p>
             <b>Read Sean&apos;s take →</b>
           </div>
