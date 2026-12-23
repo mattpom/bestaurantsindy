@@ -424,7 +424,7 @@ export default function Home() {
             kitchen tools on our sister food site.
           </p>
         </div>
-        <div className="guideList">
+        <div className="foodList">
           <a href="/guides/date-night">
             <div>
               <strong>Plan an Indianapolis date night</strong>
@@ -466,10 +466,15 @@ export default function Home() {
 
       <EmailSignup />
 
-            <section className="cooler">
-                    <h2>The Walk-In Cooler.</h2>        
+            <section className="section"  aria-labelledby="cooler-title">
+<div  className="heading">
+  <div>
+  <p  className="eyebrow">OFF  THE  MENU,  NOT  GONE</p>
+    <h2  id="cooler-title">The  Walk-In  Cooler.</h2>
+  </div>
         <p>Our archive. When a guide’s season ends — Halloween, Thanksgiving, and whatever comes next — it doesn’t disappear. It goes in the cooler: kept cold, still good, and back out when its season comes around again.</p>
-                      <a href="/walk-in-cooler">Step into the cooler →</a>
+        </div>
+  <a  className="under" href="/walk-in-cooler">Step into the cooler →</a>
             </section>
       <footer>
         <Link className="logo" href="/">
