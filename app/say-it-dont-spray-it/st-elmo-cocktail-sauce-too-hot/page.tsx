@@ -17,6 +17,7 @@ export default function Page() { return <main><SiteHeader/><ArticleJsonLd headli
 <p>Yes, that is a fire extinguisher next to my shrimp cocktail. I stand by it.</p>
 <h2>The sacred jar</h2>
 <p>I know what I’m risking here. In Indianapolis, St. Elmo’s cocktail sauce is a rite of passage. You <a href="/guides/take-the-visitors">take the visitors</a>, you watch their eyes water, and everybody goes home with a story.</p>
+<p>You don’t need a reservation to try it, either. The sauce is sold by the jar at Kroger, The Fresh Market, and other grocery stores in the area.</p>
 <p>The label on the jar says “World Famous.” It also says “Very Spicy.” Nobody can claim they weren’t warned.</p>
 <p>It’s still too much.</p>
 <h2>A sauce has one job</h2>
