@@ -2,7 +2,7 @@ import { FieldNote } from "../../../components/FieldNote";
 
 export const metadata = {
   alternates: {
-    canonical: "https://restaurantsindy.com/reviews/capri-italian-restaurant",
+    canonical: "https://bestaurantsindy.com/reviews/capri-italian-restaurant",
   },
   description:
     "Capri has been serving Indianapolis since 1951 — white tablecloths, dark wood, a proper Caesar, and linguini and clams in white wine broth, tucked behind the Walmart off Keystone.",
@@ -26,7 +26,7 @@ export const metadata = {
     ],
     title: "Leave the Gun, Take the Linguini and Clams",
     type: "article",
-    url: "https://restaurantsindy.com/reviews/capri-italian-restaurant",
+    url: "https://bestaurantsindy.com/reviews/capri-italian-restaurant",
   },
   title: "Leave the Gun, Take the Linguini and Clams | BestaurantsIndy",
   twitter: {
