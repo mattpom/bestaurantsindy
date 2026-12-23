@@ -28,7 +28,7 @@ export const metadata = {
     type: "article",
     url: "https://restaurantsindy.com/reviews/capri-italian-restaurant",
   },
-  title: "Leave the Gun, Take the Linguini and Clams | RestaurantsIndy",
+  title: "Leave the Gun, Take the Linguini and Clams | BestaurantsIndy",
   twitter: {
     card: "summary_large_image",
     description:
@@ -88,7 +88,7 @@ export default function CapriItalianRestaurantPage() {
         Nothing about this meal was trendy, and that's the entire point. Indianapolis has plenty of new Italian. It has very little Italian like this left. If you want lunch the way it used to be served everywhere and is served almost nowhere now, Capri is still doing it — quietly, behind a Walmart, like it has since 1951.
       </p>
       <p>Leave the gun. Take the linguini and clams.</p>
-      <p>— Sean Matthews, RestaurantsIndy</p>
+      <p>— Sean Matthews, BestaurantsIndy</p>
       <h2>The Details</h2>
       <p>
         <strong>Capri Italian Restaurant</strong>

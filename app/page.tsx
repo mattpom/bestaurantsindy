@@ -42,7 +42,7 @@ export default function Home() {
       {/* Production refresh: Sean Likes Wingies review. */}
       <header>
         <a className="logo" href="#top">
-          Restaurants<span>Indy</span>
+          Bestaurants<span>Indy</span>
         </a>
         <nav>
           <a href="/reviews">Reviews</a>
@@ -394,7 +394,7 @@ export default function Home() {
         <div className="heading">
           <div>
             <p className="eyebrow">LOCAL PARTNERSHIPS</p>
-            <h2 id="partnership-title">Work with RestaurantsIndy.</h2>
+            <h2 id="partnership-title">Work with BestaurantsIndy.</h2>
           </div>
           <p>
             Discuss a clearly labeled sponsorship or newsletter placement.
@@ -478,7 +478,7 @@ export default function Home() {
             </section>
       <footer>
         <Link className="logo" href="/">
-          Restaurants<span>Indy</span>
+          Bestaurants<span>Indy</span>
         </Link>
                         <p>Indianapolis restaurants worth leaving the house for.</p>
         <div>
@@ -496,7 +496,7 @@ export default function Home() {
           <a href="/cookie-policy">Cookie policy</a>
         </div>
         <small>
-          © 2026 RestaurantsIndy · Owned and operated by MATTPOM Digital
+          © 2026 BestaurantsIndy · Owned and operated by MATTPOM Digital
           Ventures LLC. Opinions are Sean&apos;s. Sponsored or hosted meals
           are labeled plainly.
         </small>
