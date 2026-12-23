@@ -1,38 +1,35 @@
 import { SiteHeader, SiteFooter } from "../../../components/SiteChrome";
-import { ArticleJsonLd } from "../../../components/JsonLd";
+import { ArticleJsonLd } from "../../../components/ArticleJsonLd";
 export const metadata = {
- title: "Unpopular Opinion: St. Elmo’s Cocktail Sauce Is Too Hot | BestaurantsIndy",
- description: "Sean Matthews on St. Elmo’s famous cocktail sauce: a sauce is supposed to accompany the shrimp, and this one replaces it.",
- alternates: { canonical: "/say-it-dont-spray-it/st-elmo-cocktail-sauce-too-hot" },
- openGraph: { title: "Unpopular Opinion: St. Elmo’s Cocktail Sauce Is Too Hot", description: "A sauce is supposed to accompany the shrimp. This one replaces it.", type: "article", publishedTime: "2026-12-23T00:30:00-05:00", authors: ["Sean Matthews"], images: ["/st-elmo-cocktail-sauce.jpg"] },
- twitter: { card: "summary_large_image", title: "Unpopular Opinion: St. Elmo’s Cocktail Sauce Is Too Hot", description: "A sauce is supposed to accompany the shrimp. This one replaces it.", images: ["/st-elmo-cocktail-sauce.jpg"] }
+title: "I'm Saying It Out Loud: St. Elmo's Cocktail Sauce Is Too Hot | Best Restaurants in Indianapolis",
+description: "Sean Matthews on St. Elmo’s famous cocktail sauce — and why the heat crowds out the shrimp.",
+alternates: { canonical: "/say-it-dont-spray-it/st-elmo-cocktail-sauce-too-hot" },
+openGraph: { title: "I'm Saying It Out Loud: St. Elmo's Cocktail Sauce Is Too Hot", description: "Sean Matthews on St. Elmo’s famous cocktail sauce — and why the heat crowds out the shrimp.", type: "article", publishedTime: "2026-12-23", authors: ["Sean Matthews"], images: ["/st-elmo-shrimp-cocktail.jpg"] },
+twitter: { card: "summary_large_image", title: "I'm Saying It Out Loud: St. Elmo's Cocktail Sauce Is Too Hot", description: "Sean Matthews on St. Elmo’s famous cocktail sauce — and why the heat crowds out the shrimp.", images: ["/st-elmo-shrimp-cocktail.jpg"] },
 };
-export default function Page() { return <main><SiteHeader/><ArticleJsonLd headline="Unpopular Opinion: St. Elmo’s Cocktail Sauce Is Too Hot" description={metadata.description} path={metadata.alternates.canonical} image="/st-elmo-cocktail-sauce.jpg"/><article className="articlePage opinionArticle"><div className="articleHead">
-<p className="eyebrow">SAY IT, DON&apos;T SPRAY IT · ONE MAN&apos;S OPINION</p>
-<h1>Unpopular Opinion: St.&nbsp;Elmo’s Cocktail Sauce Is Too Hot</h1><p className="opinionDeck">A sauce is supposed to accompany the shrimp. This one replaces it.</p>
-<div className="opinionByline"><img src="/sean-profile-blue.png" alt="Sean Matthews"/><div><span>OPINION BY</span><strong>Sean Matthews</strong></div></div>
-<p><time dateTime="2026-12-23">December 23, 2026</time></p></div>
-<img className="articleImage" style={{marginTop: 60}} src="/st-elmo-cocktail-sauce.jpg" alt="A jar of St. Elmo cocktail sauce and a dish of shrimp in front of a red fire extinguisher"/>
+export default function Page() { return <main><SiteHeader />
+<p className="eyebrow">SAY IT, DON&apos;T SPRAY IT • ONE MAN&apos;S OPINION</p>
+<h1>I'm Saying It Out Loud: St.&nbsp;Elmo's Cocktail Sauce Is Too Hot</h1>
+<div className="opinionByline"><img src="/sean-matthews.jpg" alt="Sean Matthews" />By Sean Matthews</div>
+<p><time dateTime="2026-12-23">December 23, 2026</time></p>
+<img className="articleImage" style={{marginTop: "16px"}} src="/st-elmo-shrimp-cocktail.jpg" alt="The St. Elmo shrimp cocktail at Harry & Izzy's, the shrimp buried under the cocktail sauce" />
 <div className="articleBody">
-<p>Yes, that is a fire extinguisher next to my shrimp cocktail. I stand by it.</p>
-<h2>The sacred jar</h2>
-<p>I know what I’m risking here. In Indianapolis, St. Elmo’s cocktail sauce is a rite of passage. You <a href="/guides/take-the-visitors">take the visitors</a>, you watch their eyes water, and everybody goes home with a story.</p>
-<p>You don’t need a reservation to try it, either. The sauce is sold by the jar at Kroger and other grocery stores in the area.</p>
-<p>This round was at home, straight from the jar. But I’ve had the exact same experience at St. Elmo and at Harry &amp; Izzy’s.</p>
-<p>The label on the jar says “World Famous.” It also says “Very Spicy.” Nobody can claim they weren’t warned.</p>
+<p>The shrimp is under there somewhere. That's my shrimp cocktail at Harry & Izzy's — I captioned the photo "Where's the shrimp?" I'm still asking.</p>
+<h2>The sacred sauce</h2>
+<p>I know what I’m risking here. In Indianapolis, St. Elmo’s cocktail sauce is a rite of passage. You take the visitors, you watch their eyes water, and everybody goes home with a story.</p>
+<p>Harry & Izzy's serves the same St. Elmo sauce — same owners, same recipe — and it lands on the table exactly like this: a mound. They call it world famous, and the heat is the fame. Nobody can claim they weren't warned.</p>
 <p>It’s still too much.</p>
 <h2>A sauce has one job</h2>
-<p>I always thought sauces and toppings were supposed to be accompaniments. Butter does that job for lobster. Lemon does it for fish. You notice them, and you still know what you’re eating.</p>
-<p>A sauce is the backup singer. It should make the lead sound better. It should not grab the microphone.</p>
+<p>I always thought sauces and toppings were supposed to work for the main ingredient. The shrimp is the meal, and the sauce is there to make the shrimp better.</p>
+<p>A sauce is the backup singer. It should make the star shine. It should bring the flavor without taking the spotlight.</p>
 <h2>Where did the shrimp go?</h2>
-<p>Dip a shrimp in this and all you taste is cocktail sauce. Shrimp is sweet and delicate, and here it never has a chance.</p>
-<p>So why bother with the shrimp? Or the crab meat? Put this sauce on a saltine and you’d have the same experience for a lot less money. At that point, the seafood is just a spoon.</p>
+<p>Dip a shrimp in this and all you taste is cocktail sauce. No shrimp, no sweetness, no ocean — just fire.</p>
+<p>So why bother with the shrimp? Or the crab meat? Or the fish. You notice them, and you still know what you ordered.</p>
 <h2>But the heat is the point</h2>
-<p>For plenty of people, it is. If you’re chasing that horseradish hit, this jar delivers, and I won’t talk you out of it. But then admit what you came for. You didn’t want shrimp cocktail. You wanted sauce.</p>
+<p>For plenty of people, it is. If you’re chasing that horseradish hit, this sauce delivers, and I won’t talk you out of it.</p>
 <h2>The verdict</h2>
-<p>This sauce isn’t an accompaniment. It becomes the show, and that’s not what I’m looking for in a good sauce. When I order shrimp, I want to taste shrimp.</p>
-<p><strong>SEAN’S VERDICT: TOO HOT. LET THE SHRIMP TALK.</strong></p>
-<p><strong>St. Elmo Steak House</strong> · 127 S Illinois St, Indianapolis, IN 46225 · <a href="https://www.stelmos.com/">stelmos.com</a></p>
-<aside><strong>Sean’s rule: the blindfold test</strong><p>Close your eyes and take a bite. If you can’t tell what’s under the sauce, it isn’t a sauce anymore. It’s the meal.</p></aside>
-<p><a href="/say-it-dont-spray-it">More from Say It, Don’t Spray It →</a></p>
-</div></article><SiteFooter/></main>; }
+<p>This sauce isn’t an accompaniment. It becomes the meal. The shrimp didn’t want to be in that dish. It wanted to be on the plate, and it didn’t want to share the spotlight with the sauce.</p>
+<p><strong>SEAN’S VERDICT: TOO HOT. LET THE SHRIMP TASTE LIKE SHRIMP.</strong></p>
+<p><strong>St. Elmo Steak House</strong> · 127 S Illinois St, Indianapolis, IN 46225</p>
+<aside><strong>Sean’s rule: the blindfold test</strong> — Close your eyes and eat the shrimp. If you can’t tell it’s shrimp, the sauce is doing too much.</aside>
+</div><SiteFooter /></main>; }
