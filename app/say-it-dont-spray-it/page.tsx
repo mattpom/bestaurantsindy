@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SiteHeader, SiteFooter } from "../../components/SiteChrome";
 
 export const metadata = {
+  alternates: { canonical: "https://bestaurantsindy.com/say-it-dont-spray-it" },
   title: "Say It, Don’t Spray It | RestaurantsIndy",
   description:
     "One man’s opinion, one restaurant at a time. Sean Matthews says what he thinks about Indianapolis restaurants — the good, the bad, and the overrated.",
