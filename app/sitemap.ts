@@ -15,8 +15,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/field-notes`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/guides`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/walk-in-cooler`, lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/walk-in-cooler/escape-tricks`, lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/walk-in-cooler/thanksgiving-2026`, lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/walk-in-cooler/escape-trick-or-treaters-indianapolis`, lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/walk-in-cooler/thanksgiving-dinner-indianapolis-2026`, lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/neighborhoods`, changeFrequency: "weekly", priority: 0.9 },
     ...diningGuides.map(({ id }) => ({
       url: `${base}/guides/${id}`,
@@ -30,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
-    ...reviewEntries.map(({ slug, date }) => ({
+    ...reviewEntries.filter(({ slug }, index) => reviewEntries.findIndex(entry => entry.slug === slug) === index).map(({ slug, date }) => ({
       url: `${base}/reviews/${slug}`,
       lastModified: date,
       changeFrequency: "monthly" as const,
