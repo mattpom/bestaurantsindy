@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${base}/say-it-dont-spray-it/trust-me`, lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/say-it-dont-spray-it/st-elmo-cocktail-sauce-too-hot`, lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.8 },
-    { url: `${base}/say-it-dont-spray-it/sakura-japanese-steakhouse`, lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/say-it-dont-spray-it/sakura-ocean-world-indianapolis-sushi`, lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/`, lastModified: "2026-12-22", changeFrequency: "monthly", priority: 1.0 },
     { url: `${base}/reviews`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/photo-buffet`, lastModified: "2026-12-22", changeFrequency: "weekly", priority: 0.9 },
@@ -30,23 +30,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
-    ...reviewEntries.filter(({ slug }, index) => reviewEntries.findIndex(entry => entry.slug === slug) === index).map(({ slug, date }) => ({
-      url: `${base}/reviews/${slug}`,
-      lastModified: date,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
+    ...reviewEntries
+      .filter(({ href }, index) => reviewEntries.findIndex(entry => entry.href === href) === index)
+      .map(({ href, publishedAt }) => ({
+        url: `${base}${href}`,
+        lastModified: publishedAt,
+        changeFrequency: "monthly" as const,
+        priority: 0.8,
+      })),
     { url: `${base}/say-it-dont-spray-it`, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/indianapolis-seafood-problem`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/portillos-follow-your-heart`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/the-server-who-doesnt-eat-sushi`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${base}/say-it-dont-spray-it/indianapolis-seafood-problem`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
+    { url: `${base}/say-it-dont-spray-it/portillos-follow-your-heart`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/say-it-dont-spray-it/the-server-who-doesnt-eat-sushi`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/the-best-indy-restaurant-nobody-knows`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/say-it-dont-spray-it/the-best-indy-restaurant-nobody-knows`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/say-it-dont-spray-it/hot-honey-everything`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/say-it-dont-spray-it/takeout-is-a-scam`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/say-it-dont-spray-it/portillos-italian-beef`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/say-it-dont-spray-it/five-guys-is-expensive`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/about`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.6 },
   ];
 }
