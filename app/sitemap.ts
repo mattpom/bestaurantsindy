@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { diningGuides } from "./guides/data";
-import { neighborhoods } from "./neighborhoods";
+import { neighborhoods } from "./neighborhoods/data";
 import { reviewEntries } from "./reviews/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
