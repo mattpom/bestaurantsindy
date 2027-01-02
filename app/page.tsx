@@ -500,6 +500,9 @@ export default function Home() {
           Ventures LLC. Opinions are Sean&apos;s. Sponsored or hosted meals
           are labeled plainly.
         </small>
+        <small>    
+        <a href="https://brokemodelife.com/family.html">Part of the MATTPOM Digital Ventures family</a>
+        </small>
       </footer>
     </main>
   );
